@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+.env
+.env.local
+data/products.json
+data/orders.json
+public/uploads/*
+!public/uploads/.gitkeep
